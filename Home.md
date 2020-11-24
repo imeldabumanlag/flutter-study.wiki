@@ -1,9 +1,10 @@
-chapter 1 - UI
-Build - use how widgets build together 
+# chapter 1 - UI
 
-widget tree 
+## Build - use how widgets build together 
 
-in flutter we always declare our UI by composing widegts together into a widget tree
+- widget tree 
+
+> in flutter we always declare our UI by composing widegts together into a widget tree
 
 bottom up 
 
@@ -40,3 +41,9 @@ firebase auth - use firebase as back end to store and sign in both user credenti
 
 anonymous 
 
+```dart
+
+class {
+}
+
+```
